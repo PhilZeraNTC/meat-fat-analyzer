@@ -1,0 +1,15 @@
+# Ambientes virtuais
+venv/
+env/
+.env
+
+# Cache do Python e pacotes
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Imagens de teste locais (opcional, remova se quiser subir as fotos pro github)
+*.jpg
+*.png
+!data/ # Caso crie uma pasta só para dados de exemplo
